@@ -1,4 +1,3 @@
-# blinkit-delivery-operations-analysis
 # Blinkit Delivery Operations Analysis
 
 ## 📌 Project Overview
